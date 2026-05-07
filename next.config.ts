@@ -2,10 +2,6 @@ import type { NextConfig } from 'next'
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
-  // Enable Next.js instrumentation hook (required for Vercel Speed Insights)
-  experimental: {
-    instrumentationHook: true,
-  },
   images: {
     remotePatterns: [
       {
