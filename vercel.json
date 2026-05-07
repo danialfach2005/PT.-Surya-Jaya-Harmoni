@@ -1,6 +1,5 @@
 {
   "version": 2,
-  "name": "surya-jaya-harmoni",
   "buildCommand": "bun run build",
   "installCommand": "bun install",
   "framework": "nextjs",
