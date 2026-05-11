@@ -51,10 +51,10 @@ export default function Navbar() {
             </motion.div>
             <div className="flex flex-col">
               <span className="font-heading font-bold text-sm sm:text-base text-white leading-tight">
-                PT. Surya Jaya
+                PT. Surya Jaya Harmoni
               </span>
               <span className="font-heading font-bold text-sm sm:text-base text-accent leading-tight">
-                Harmoni
+                SJH
               </span>
             </div>
           </Link>
